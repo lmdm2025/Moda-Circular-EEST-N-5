@@ -1,0 +1,21 @@
+body {
+  background-color: yellow;
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  background-color: orange;
+  height: 150px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.tituloHeader {
+  font-family: sans-serif;
+}
+.nav-list {
+  list-style: none;
+  text-decoration: none;
+}
+footer {
+  background-color: orange;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}

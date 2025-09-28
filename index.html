@@ -4,16 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moda Circular EEST N°5</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;7
+00&disp lay=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header>
-      <h1>Moda Circular</h1>
+      <h1 class="tituloHeader">Moda Circular</h1>
       <h2>E.E.S.T. N°5</h2>
       <img src="logoCentro.png" alt="Logo del Centro de Estudiantes" />
     </header>
     <nav>
-      <ul>
+      <ul class="nav-list">
         <li><a href="index.html">Inicio</a></li>
         <li><a href="miembros.html">Miembros</a></li>
         <li><a href="catalogo.html">Catalogo</a></li>
@@ -30,12 +35,36 @@
           proyectos.
         </p>
       </section>
+      <section>
+        <form action="https://formspree.io/f/xanjajnb" method="post">
+          <label for="name">Ingrese su nombre</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Ingrese su correo electrónico</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Envíe su mensaje</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
     </main>
     <footer>
       <p>Contactos</p>
-      <a href="whatsapp.com"><img src="whatsapp.png" alt="logo Whatsapp" /></a>
+      <a href="whatsapp.com"
+        ><img
+          src="img/wspLogo.webp"
+          alt="logo Whatsapp"
+          width="50px"
+          height="50px"
+      /></a>
       <a href="instagram.com"
-        ><img src="instagram.png" alt="logo Whatsapp"
+        ><img
+          src="img/instagramLogo.png"
+          alt="logo Whatsapp"
+          height="50px"
+          width="50px"
       /></a>
     </footer>
   </body>
